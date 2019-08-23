@@ -31,7 +31,9 @@ Get-DscResource -Module ActiveDirectoryCSDsc
 ## Included resources
 
 - [AdcsCertificationAuthority](AdcsCertificationAuthority)
+- [AdcsCertificationAuthoritySettings](AdcsCertificationAuthoritySettings)
 - [AdcsEnrollmentPolicyWebService](AdcsEnrollmentPolicyWebService)
 - [AdcsOcspExtension](AdcsOcspExtension)
 - [AdcsOnlineResponder](AdcsOnlineResponder)
+- [AdcsTemplate](AdcsTemplate)
 - [AdcsWebEnrollment](AdcsWebEnrollment)

@@ -18,7 +18,7 @@
 | **HashAlgorithmName** | write | String | Specifies the signature hash algorithm used by the certification authority. ||
 | **IgnoreUnicode** | write | Boolean | Specifies that Unicode characters are allowed in certification authority name string. ||
 | **KeyContainerName** | write | String | Specifies the name of an existing private key container. ||
-| **KeyLength** | write | Uint32 | Specifies the bit length for new certification authority key. ||
+| **KeyLength** | write | UInt32 | Specifies the bit length for new certification authority key. ||
 | **LogDirectory** | write | String | Specifies the folder location of the certification authority database log. ||
 | **OutputCertRequestFile** | write | String | Specifies the folder location for certificate request file. ||
 | **OverwriteExistingCAinDS** | write | Boolean | Specifies that the computer object in the Active Directory Domain Service domain should be overwritten with the same computer name. ||
@@ -26,7 +26,7 @@
 | **OverwriteExistingKey** | write | Boolean | Overwrite existing key container with the same name ||
 | **ParentCA** | write | String | Specifies the configuration string of the parent certification authority that will certify this CA. ||
 | **ValidityPeriod** | write | String | Specifies the validity period of the certification authority certificate in hours, days, weeks, months or years. If this is a subordinate CA, do not use this parameter, because the validity period is determined by the parent CA. |Hours, Days, Months, Years|
-| **ValidityPeriodUnits** | write | Uint32 | Validity period of the certification authority certificate. If this is a subordinate CA, do not specify this parameter because the validity period is determined by the parent CA. ||
+| **ValidityPeriodUnits** | write | UInt32 | Validity period of the certification authority certificate. If this is a subordinate CA, do not specify this parameter because the validity period is determined by the parent CA. ||
 
 ## Description
 
