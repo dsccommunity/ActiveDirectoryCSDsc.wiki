@@ -1,32 +1,32 @@
-﻿# AdcsCertificationAuthority
+# AdcsCertificationAuthority
 
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be 'Yes'. |Yes|
-| **CAType** | Required | String | Specifies the type of certification authority to install. The possible values are EnterpriseRootCA, EnterpriseSubordinateCA, StandaloneRootCA, or StandaloneSubordinateCA. |EnterpriseRootCA, EnterpriseSubordinateCA, StandaloneRootCA, StandaloneSubordinateCA|
-| **Credential** | Required | PSCredential | To install an enterprise certification authority, the computer must be joined to an Active Directory Domain Services domain and a user account that is a member of the Enterprise Admin group is required. To install a standalone certification authority, the computer can be in a workgroup or AD DS domain. If the computer is in a workgroup, a user account that is a member of Administrators is required. If the computer is in an AD DS domain, a user account that is a member of Domain Admins is required. ||
-| **Ensure** | write | String | Specifies whether the Certificate Authority should be installed or uninstalled. |Present, Absent|
-| **CACommonName** | write | String | Specifies the certification authority common name. ||
-| **CADistinguishedNameSuffix** | write | String | Specifies the certification authority distinguished name suffix. ||
-| **CertFile** | write | String | Specifies the file name of certification authority PKCS 12 formatted certificate file. ||
-| **CertFilePassword** | write | PSCredential | Specifies the password for certification authority certificate file. ||
-| **CertificateID** | write | String | Specifies the thumbprint or serial number of certification authority certificate. ||
-| **CryptoProviderName** | write | String | The name of the cryptographic service provider or key storage provider that is used to generate or store the private key for the CA. ||
-| **DatabaseDirectory** | write | String | Specifies the folder location of the certification authority database. ||
-| **HashAlgorithmName** | write | String | Specifies the signature hash algorithm used by the certification authority. ||
-| **IgnoreUnicode** | write | Boolean | Specifies that Unicode characters are allowed in certification authority name string. ||
-| **KeyContainerName** | write | String | Specifies the name of an existing private key container. ||
-| **KeyLength** | write | UInt32 | Specifies the bit length for new certification authority key. ||
-| **LogDirectory** | write | String | Specifies the folder location of the certification authority database log. ||
-| **OutputCertRequestFile** | write | String | Specifies the folder location for certificate request file. ||
-| **OverwriteExistingCAinDS** | write | Boolean | Specifies that the computer object in the Active Directory Domain Service domain should be overwritten with the same computer name. ||
-| **OverwriteExistingDatabase** | write | Boolean | Specifies that the existing certification authority database should be overwritten. ||
-| **OverwriteExistingKey** | write | Boolean | Overwrite existing key container with the same name ||
-| **ParentCA** | write | String | Specifies the configuration string of the parent certification authority that will certify this CA. ||
-| **ValidityPeriod** | write | String | Specifies the validity period of the certification authority certificate in hours, days, weeks, months or years. If this is a subordinate CA, do not use this parameter, because the validity period is determined by the parent CA. |Hours, Days, Months, Years|
-| **ValidityPeriodUnits** | write | UInt32 | Validity period of the certification authority certificate. If this is a subordinate CA, do not specify this parameter because the validity period is determined by the parent CA. ||
+| **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be 'Yes'. | Yes |
+| **CAType** | Required | String | Specifies the type of certification authority to install. The possible values are EnterpriseRootCA, EnterpriseSubordinateCA, StandaloneRootCA, or StandaloneSubordinateCA. | EnterpriseRootCA, EnterpriseSubordinateCA, StandaloneRootCA, StandaloneSubordinateCA |
+| **Credential** | Required | PSCredential | To install an enterprise certification authority, the computer must be joined to an Active Directory Domain Services domain and a user account that is a member of the Enterprise Admin group is required. To install a standalone certification authority, the computer can be in a workgroup or AD DS domain. If the computer is in a workgroup, a user account that is a member of Administrators is required. If the computer is in an AD DS domain, a user account that is a member of Domain Admins is required. | |
+| **Ensure** | Write | String | Specifies whether the Certificate Authority should be installed or uninstalled. | Present, Absent |
+| **CACommonName** | Write | String | Specifies the certification authority common name. | |
+| **CADistinguishedNameSuffix** | Write | String | Specifies the certification authority distinguished name suffix. | |
+| **CertFile** | Write | String | Specifies the file name of certification authority PKCS 12 formatted certificate file. | |
+| **CertFilePassword** | Write | PSCredential | Specifies the password for certification authority certificate file. | |
+| **CertificateID** | Write | String | Specifies the thumbprint or serial number of certification authority certificate. | |
+| **CryptoProviderName** | Write | String | The name of the cryptographic service provider or key storage provider that is used to generate or store the private key for the CA. | |
+| **DatabaseDirectory** | Write | String | Specifies the folder location of the certification authority database. | |
+| **HashAlgorithmName** | Write | String | Specifies the signature hash algorithm used by the certification authority. | |
+| **IgnoreUnicode** | Write | Boolean | Specifies that Unicode characters are allowed in certification authority name string. | |
+| **KeyContainerName** | Write | String | Specifies the name of an existing private key container. | |
+| **KeyLength** | Write | UInt32 | Specifies the bit length for new certification authority key. | |
+| **LogDirectory** | Write | String | Specifies the folder location of the certification authority database log. | |
+| **OutputCertRequestFile** | Write | String | Specifies the folder location for certificate request file. | |
+| **OverwriteExistingCAinDS** | Write | Boolean | Specifies that the computer object in the Active Directory Domain Service domain should be overwritten with the same computer name. | |
+| **OverwriteExistingDatabase** | Write | Boolean | Specifies that the existing certification authority database should be overwritten. | |
+| **OverwriteExistingKey** | Write | Boolean | Overwrite existing key container with the same name | |
+| **ParentCA** | Write | String | Specifies the configuration string of the parent certification authority that will certify this CA. | |
+| **ValidityPeriod** | Write | String | Specifies the validity period of the certification authority certificate in hours, days, weeks, months or years. If this is a subordinate CA, do not use this parameter, because the validity period is determined by the parent CA. | Hours, Days, Months, Years |
+| **ValidityPeriodUnits** | Write | UInt32 | Validity period of the certification authority certificate. If this is a subordinate CA, do not specify this parameter because the validity period is determined by the parent CA. | |
 
 ## Description
 

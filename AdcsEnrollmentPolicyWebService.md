@@ -1,14 +1,14 @@
-﻿# AdcsEnrollmentPolicyWebService
+# AdcsEnrollmentPolicyWebService
 
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **AuthenticationType** | Key | String | Specifies the authentication type used by the Certificate Enrollment Policy Web Service. |Certificate, Kerberos, UserName|
-| **SslCertThumbprint** | Required | String | Specifies the thumbprint of the certificate used by Internet Information Service (IIS) to enable support for required Secure Sockets Layer (SSL). ||
-| **Credential** | Required | PSCredential | If the Certificate Enrollment Policy Web service is configured to use Standalone certification authority, then an account that is a member of the local Administrators on the CA is required. If the Certificate Enrollment Policy Web service is configured to use an Enterprise CA, then an account that is a member of Domain Admins is required. ||
-| **KeyBasedRenewal** | Write | Boolean | Configures the Certificate Enrollment Policy Web Service to operate in key-based renewal mode. Defaults to False. ||
-| **Ensure** | Write | String | Specifies whether the Certificate Enrollment Policy Web feature should be installed or uninstalled. Defaults to Present. |Present, Absent|
+| **AuthenticationType** | Key | String | Specifies the authentication type used by the Certificate Enrollment Policy Web Service. | Certificate, Kerberos, UserName |
+| **SslCertThumbprint** | Required | String | Specifies the thumbprint of the certificate used by Internet Information Service (IIS) to enable support for required Secure Sockets Layer (SSL). | |
+| **Credential** | Required | PSCredential | If the Certificate Enrollment Policy Web service is configured to use Standalone certification authority, then an account that is a member of the local Administrators on the CA is required. If the Certificate Enrollment Policy Web service is configured to use an Enterprise CA, then an account that is a member of Domain Admins is required. | |
+| **KeyBasedRenewal** | Write | Boolean | Configures the Certificate Enrollment Policy Web Service to operate in key-based renewal mode. Defaults to False. | |
+| **Ensure** | Write | String | Specifies whether the Certificate Enrollment Policy Web feature should be installed or uninstalled. Defaults to Present. | Present, Absent |
 
 ## Description
 

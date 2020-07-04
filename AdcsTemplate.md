@@ -1,11 +1,11 @@
-﻿# AdcsTemplate
+# AdcsTemplate
 
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Name** | Key | String | Specifies the name of the CA template ||
-| **Ensure** | Write | String | Specifies whether the CA Template should be added or removed. |Present, Absent|
+| **Name** | Key | String | Specifies the name of the CA template | |
+| **Ensure** | Write | String | Specifies whether the CA Template should be added or removed. | Present, Absent |
 
 ## Description
 

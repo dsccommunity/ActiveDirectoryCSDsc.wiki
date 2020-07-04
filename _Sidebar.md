@@ -1,7 +1,6 @@
 # ActiveDirectoryCSDsc Module
-
-- [Home](Home)
-- [Setting up Gulp for tests](Running-Gulp-based-tests)
+ 
+- [AdcsAuthorityInformationAccess](AdcsAuthorityInformationAccess)
 - [AdcsCertificationAuthority](AdcsCertificationAuthority)
 - [AdcsCertificationAuthoritySettings](AdcsCertificationAuthoritySettings)
 - [AdcsEnrollmentPolicyWebService](AdcsEnrollmentPolicyWebService)
@@ -9,3 +8,5 @@
 - [AdcsOnlineResponder](AdcsOnlineResponder)
 - [AdcsTemplate](AdcsTemplate)
 - [AdcsWebEnrollment](AdcsWebEnrollment)
+- [Home](Home)
+- [Running-Gulp-based-tests](Running-Gulp-based-tests)
