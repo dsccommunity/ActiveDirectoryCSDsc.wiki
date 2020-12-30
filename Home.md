@@ -1,6 +1,6 @@
 # Welcome to the ActiveDirectoryCSDsc wiki
 
-<sup>*ActiveDirectoryCSDsc v5.0.1-preview0001*</sup>
+<sup>*ActiveDirectoryCSDsc v5.0.1-preview0002*</sup>
 
 Here you will find all the information you need to make use of the ActiveDirectoryCSDsc
 DSC resources, including details of the resources that are available, current
@@ -32,4 +32,4 @@ Get-DscResource -Module ActiveDirectoryCSDsc
 
 ## Change Log
 
-A full list of changes in each version can be found in the [change log](https://github.com/dsccommunity/ActiveDirectoryCSDsc/blob/master/CHANGELOG.md).
+A full list of changes in each version can be found in the [change log](https://github.com/dsccommunity/ActiveDirectoryCSDsc/blob/main/CHANGELOG.md).
