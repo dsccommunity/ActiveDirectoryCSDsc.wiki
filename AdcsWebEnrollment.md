@@ -4,10 +4,10 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be 'Yes' | Yes |
+| **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be 'Yes' | `Yes` |
 | **CAConfig** | Write | String | CAConfig parameter string. Do not specify this if there is a local CA installed. | |
 | **Credential** | Required | PSCredential | If the Web Enrollment service is configured to use Standalone certification authority, then an account that is a member of the local Administrators on the CA is required. If the Web Enrollment service is configured to use an Enterprise CA, then an account that is a member of Domain Admins is required. | |
-| **Ensure** | Write | String | Specifies whether the Web Enrollment feature should be installed or uninstalled. | Present, Absent |
+| **Ensure** | Write | String | Specifies whether the Web Enrollment feature should be installed or uninstalled. | `Present`, `Absent` |
 
 ## Description
 

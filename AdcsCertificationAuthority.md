@@ -4,10 +4,10 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be 'Yes'. | Yes |
-| **CAType** | Required | String | Specifies the type of certification authority to install. The possible values are EnterpriseRootCA, EnterpriseSubordinateCA, StandaloneRootCA, or StandaloneSubordinateCA. | EnterpriseRootCA, EnterpriseSubordinateCA, StandaloneRootCA, StandaloneSubordinateCA |
+| **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be 'Yes'. | `Yes` |
+| **CAType** | Required | String | Specifies the type of certification authority to install. The possible values are EnterpriseRootCA, EnterpriseSubordinateCA, StandaloneRootCA, or StandaloneSubordinateCA. | `EnterpriseRootCA`, `EnterpriseSubordinateCA`, `StandaloneRootCA`, `StandaloneSubordinateCA` |
 | **Credential** | Required | PSCredential | To install an enterprise certification authority, the computer must be joined to an Active Directory Domain Services domain and a user account that is a member of the Enterprise Admin group is required. To install a standalone certification authority, the computer can be in a workgroup or AD DS domain. If the computer is in a workgroup, a user account that is a member of Administrators is required. If the computer is in an AD DS domain, a user account that is a member of Domain Admins is required. | |
-| **Ensure** | Write | String | Specifies whether the Certificate Authority should be installed or uninstalled. | Present, Absent |
+| **Ensure** | Write | String | Specifies whether the Certificate Authority should be installed or uninstalled. | `Present`, `Absent` |
 | **CACommonName** | Write | String | Specifies the certification authority common name. | |
 | **CADistinguishedNameSuffix** | Write | String | Specifies the certification authority distinguished name suffix. | |
 | **CertFile** | Write | String | Specifies the file name of certification authority PKCS 12 formatted certificate file. | |
@@ -25,7 +25,7 @@
 | **OverwriteExistingDatabase** | Write | Boolean | Specifies that the existing certification authority database should be overwritten. | |
 | **OverwriteExistingKey** | Write | Boolean | Overwrite existing key container with the same name | |
 | **ParentCA** | Write | String | Specifies the configuration string of the parent certification authority that will certify this CA. | |
-| **ValidityPeriod** | Write | String | Specifies the validity period of the certification authority certificate in hours, days, weeks, months or years. If this is a subordinate CA, do not use this parameter, because the validity period is determined by the parent CA. | Hours, Days, Months, Years |
+| **ValidityPeriod** | Write | String | Specifies the validity period of the certification authority certificate in hours, days, weeks, months or years. If this is a subordinate CA, do not use this parameter, because the validity period is determined by the parent CA. | `Hours`, `Days`, `Months`, `Years` |
 | **ValidityPeriodUnits** | Write | UInt32 | Validity period of the certification authority certificate. If this is a subordinate CA, do not specify this parameter because the validity period is determined by the parent CA. | |
 
 ## Description

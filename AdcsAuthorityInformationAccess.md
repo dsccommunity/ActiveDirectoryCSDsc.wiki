@@ -4,7 +4,7 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be 'Yes'. | Yes |
+| **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be 'Yes'. | `Yes` |
 | **AiaUri** | Write | StringArray[] | Specifies the list of URIs that should be included in the AIA extension of the issued certificate. | |
 | **OcspUri** | Write | StringArray[] | Specifies the list of URIs that should be included in the Online Responder OCSP extension of the issued certificate. | |
 | **AllowRestartService** | Write | Boolean | Allows the Certificate Authority service to be restarted if changes are made. Defaults to false. | |

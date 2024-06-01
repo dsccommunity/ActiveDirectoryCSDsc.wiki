@@ -4,18 +4,18 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be 'Yes'. | Yes |
+| **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be 'Yes'. | `Yes` |
 | **CACertPublicationURLs** | Write | StringArray[] | Specifies an array of Certificate Authority certificate publication URLs, each prepended with an integer representing the type of URL endpoint. | |
 | **CRLPublicationURLs** | Write | StringArray[] | Specifies an array of Certificate Revocation List publication URLs, each prepended with an integer representing the type of URL endpoint. | |
 | **CRLOverlapUnits** | Write | UInt32 | Specifies the number of units for the certificate revocation list overlap period. | |
-| **CRLOverlapPeriod** | Write | String | Specifies the units of measurement for the certificate revocation list overlap period. | Hours, Days, Weeks, Months, Years |
+| **CRLOverlapPeriod** | Write | String | Specifies the units of measurement for the certificate revocation list overlap period. | `Hours`, `Days`, `Weeks`, `Months`, `Years` |
 | **CRLPeriodUnits** | Write | UInt32 | Specifies the number of units for the certificate revocation period. | |
-| **CRLPeriod** | Write | String | Specifies the units of measurement for the certificate revocation period. | Hours, Days, Weeks, Months, Years |
+| **CRLPeriod** | Write | String | Specifies the units of measurement for the certificate revocation period. | `Hours`, `Days`, `Weeks`, `Months`, `Years` |
 | **ValidityPeriodUnits** | Write | UInt32 | Specifies the number of units for the validity period of certificates issued by this certificate authority. | |
-| **ValidityPeriod** | Write | String | Specifies the units of measurement for the validity period of certificates issued by this certificate authority. | Hours, Days, Weeks, Months, Years |
+| **ValidityPeriod** | Write | String | Specifies the units of measurement for the validity period of certificates issued by this certificate authority. | `Hours`, `Days`, `Weeks`, `Months`, `Years` |
 | **DSConfigDN** | Write | String | Specifies the distinguished name of the directory services configuration object that contains this certificate authority in the Active Directory. | |
 | **DSDomainDN** | Write | String | Specifies the distinguished name of the directory services object that contains this certificate authority in the Active Directory. | |
-| **AuditFilter** | Write | StringArray[] | Specifies an array of audit categories to enable audit logging for. | StartAndStopADCS, BackupAndRestoreCADatabase, IssueAndManageCertificateRequests, RevokeCertificatesAndPublishCRLs, ChangeCASecuritySettings, StoreAndRetrieveArchivedKeys, ChangeCAConfiguration |
+| **AuditFilter** | Write | StringArray[] | Specifies an array of audit categories to enable audit logging for. | `StartAndStopADCS`, `BackupAndRestoreCADatabase`, `IssueAndManageCertificateRequests`, `RevokeCertificatesAndPublishCRLs`, `ChangeCASecuritySettings`, `StoreAndRetrieveArchivedKeys`, `ChangeCAConfiguration` |
 
 ## Description
 
