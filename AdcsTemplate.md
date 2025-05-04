@@ -1,5 +1,3 @@
-# AdcsTemplate
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
@@ -56,4 +54,6 @@ Configuration AdcsTemplate_RemoveTemplate_Config
     }
 }
 ```
+
+
 

@@ -1,5 +1,3 @@
-# AdcsCertificationAuthority
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
@@ -7,7 +5,6 @@
 | **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be 'Yes'. | `Yes` |
 | **CAType** | Required | String | Specifies the type of certification authority to install. The possible values are EnterpriseRootCA, EnterpriseSubordinateCA, StandaloneRootCA, or StandaloneSubordinateCA. | `EnterpriseRootCA`, `EnterpriseSubordinateCA`, `StandaloneRootCA`, `StandaloneSubordinateCA` |
 | **Credential** | Required | PSCredential | To install an enterprise certification authority, the computer must be joined to an Active Directory Domain Services domain and a user account that is a member of the Enterprise Admin group is required. To install a standalone certification authority, the computer can be in a workgroup or AD DS domain. If the computer is in a workgroup, a user account that is a member of Administrators is required. If the computer is in an AD DS domain, a user account that is a member of Domain Admins is required. | |
-| **Ensure** | Write | String | Specifies whether the Certificate Authority should be installed or uninstalled. | `Present`, `Absent` |
 | **CACommonName** | Write | String | Specifies the certification authority common name. | |
 | **CADistinguishedNameSuffix** | Write | String | Specifies the certification authority distinguished name suffix. | |
 | **CertFile** | Write | String | Specifies the file name of certification authority PKCS 12 formatted certificate file. | |
@@ -15,6 +12,7 @@
 | **CertificateID** | Write | String | Specifies the thumbprint or serial number of certification authority certificate. | |
 | **CryptoProviderName** | Write | String | The name of the cryptographic service provider or key storage provider that is used to generate or store the private key for the CA. | |
 | **DatabaseDirectory** | Write | String | Specifies the folder location of the certification authority database. | |
+| **Ensure** | Write | String | Specifies whether the Certificate Authority should be installed or uninstalled. | `Present`, `Absent` |
 | **HashAlgorithmName** | Write | String | Specifies the signature hash algorithm used by the certification authority. | |
 | **IgnoreUnicode** | Write | Boolean | Specifies that Unicode characters are allowed in certification authority name string. | |
 | **KeyContainerName** | Write | String | Specifies the name of an existing private key container. | |
@@ -120,4 +118,6 @@ Configuration AdcsCertificationAuthority_RetireCertificationAthority_Config
     }
 }
 ```
+
+
 

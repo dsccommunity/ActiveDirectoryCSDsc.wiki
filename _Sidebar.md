@@ -1,6 +1,6 @@
 ﻿[Home](Home)
 
-### General
+### Resources
 
 - [AdcsAuthorityInformationAccess](AdcsAuthorityInformationAccess)
 - [AdcsCertificationAuthority](AdcsCertificationAuthority)

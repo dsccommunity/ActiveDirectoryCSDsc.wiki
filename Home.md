@@ -1,6 +1,6 @@
 # Welcome to the ActiveDirectoryCSDsc wiki
 
-<sup>*ActiveDirectoryCSDsc v5.1.0-preview0002*</sup>
+<sup>*ActiveDirectoryCSDsc v5.1.0-preview0003*</sup>
 
 Here you will find all the information you need to make use of the ActiveDirectoryCSDsc
 DSC resources, including details of the resources that are available, current
